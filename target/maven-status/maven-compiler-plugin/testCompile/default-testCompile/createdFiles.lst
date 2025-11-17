@@ -1,0 +1,4 @@
+com\example\assignment\cart\CartServiceImplTest.class
+com\example\assignment\order\OrderServiceImplTest.class
+com\example\assignment\product\ProductServiceImplTest.class
+com\example\assignment\user\UserServiceImplTest.class

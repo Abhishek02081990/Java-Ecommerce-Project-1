@@ -1,0 +1,11 @@
+services:
+  demo-app:
+    build: .
+    container_name: e-commerce-app
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+    restart: always
